@@ -1,0 +1,4 @@
+@import "./styles/globals.css"; /* Custom CSS first */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
